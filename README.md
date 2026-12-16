@@ -1,125 +1,60 @@
-<h1 align="center">👋 Olá, eu sou Mateus Oliveira</h1>
-
+<h1 align="center">Mateus Oliveira</h1>
 <p align="center">
-  🇧🇷 Desenvolvedor Full Stack | Sistemas Empresariais (ERP/CRM) <br/>
-  💻 PHP • Java (Spring Boot) • React + TypeScript • MySQL/PostgreSQL • Docker
+  <strong>Desenvolvedor Full Stack</strong><br>
+  TypeScript · React · Next.js · PHP · Laravel · PostgreSQL
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mateus-oliveira-a290552b5/">LinkedIn</a> ·
+  <a href="mailto:mateusoliiveira000@gmail.com">E-mail</a> ·
+  <a href="https://github.com/mateusoliiveiira?tab=repositories">Todos os repositórios</a>
 </p>
 
-<p align="center">
-  <a href="www.linkedin.com/in/mateus-oliveira-a290552b5">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mateusoliiveira000@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+Desenvolvo lojas virtuais, painéis administrativos e APIs. Gosto de acompanhar uma funcionalidade de ponta a ponta, da interação na tela às regras que mantêm os dados consistentes no banco.
 
-<p align="center">
+Curso **Ciência da Computação na Unimar**, tenho formação técnica em **Análise e Desenvolvimento de Sistemas pelo SENAI** e busco uma oportunidade em desenvolvimento full stack.
 
-  <img src="https://komarev.com/ghpvc/?username=Mateusoliiveiiira&label=Visitas%20no%20perfil&color=0e75b6&style=for-the-badge" alt="visitor counter" />
-</p>
+## Projetos em destaque
 
+### [Zer01 Conceito](https://github.com/mateusoliiveiira/zero1-loja) · Loja virtual de streetwear
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" />
-</p>
+O cliente filtra produtos por tamanho, cor e preço, monta o carrinho e envia o pedido pelo WhatsApp. A loja acompanha os pedidos e gerencia o estoque pelo painel administrativo.
 
+- **Checkout** — O servidor valida os dados com Zod e consulta os preços no PostgreSQL antes de calcular o total.
+- **Estoque** — A criação do pedido e a baixa dos itens ocorrem na mesma transação. Se um item estiver indisponível, o banco desfaz a operação inteira.
+- **Administração** — O painel usa NextAuth e permite atualizar o catálogo, acompanhar o estoque mínimo e alterar o status dos pedidos.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="coding gif"/>
-</p>
+`Next.js 16` `React 19` `TypeScript` `PostgreSQL` `Prisma 7` `Docker` `Vercel`
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" />
-</p>
+[Ver rota de checkout](https://github.com/mateusoliiveiira/zero1-loja/blob/main/src/app/api/checkout/route.ts) · [Examinar a transação de estoque](https://github.com/mateusoliiveiira/zero1-loja/blob/main/src/lib/repositories/orders.ts)
 
----
+### [NexusDash](https://github.com/mateusoliiveiira/nexus-dashboard) · Painel de criptoativos
 
-## 🚀 Resumo Profissional
+Painel responsivo para consultar saldos, filtrar usuários e simular movimentações. O login, os depósitos e os saques são simulados localmente. As cotações vêm da **API da CoinGecko**.
 
-Desenvolvedor Full Stack focado em **sistemas empresariais** e aplicações modernas, com experiência prática em:
+- O conversor aguarda uma pausa na digitação, cancela consultas pendentes e reutiliza cotações por 60 segundos para reduzir chamadas à API.
+- A lista de usuários alterna entre tabela no computador e cartões no celular, com busca, filtros e paginação.
 
-- 🏢 **Arquitetura multiempresa** (cada empresa vê apenas seus dados)
-- 📦 **Estoque, vendas e relatórios**
-- 🔐 **Autenticação, permissões e controle de usuários**
-- 🔌 **APIs REST** com Java (Spring Boot)
-- 📊 **Dashboards modernos** com React + TypeScript
-- 🗄 Modelagem de dados com **MySQL / PostgreSQL**
-- 🐳 Ambientes com **Docker** (banco e serviços)
+`React` `TypeScript` `Vite` `Tailwind CSS` `Context API`
 
----
+### [API de gestão esportiva](https://github.com/mateusoliiveiira/api-trabalho) · Back-end em PHP
 
-## 🛠 Tecnologias & Ferramentas
+API REST com rotas para modalidades, treinadores, competidores e locais. No cadastro de modalidades, o controlador valida os campos, persiste os dados com Eloquent e retorna JSON com o status HTTP correspondente, como `201` na criação e `404` quando a consulta não encontra o registro.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,react,ts,js,html,css,tailwind,bootstrap,mysql,postgres,docker,git,vscode,idea" />
-</p>
+`PHP` `Laravel` `Eloquent` `REST`
 
----
+[Ver rotas](https://github.com/mateusoliiveiira/api-trabalho/blob/main/routes/api.php) · [Ver controlador de modalidades](https://github.com/mateusoliiveiira/api-trabalho/blob/main/app/Http/Controllers/SportController.php)
 
-## 📌 Projetos em Destaque (Portfólio)
+## Atividade no GitHub
 
-### 🏢 ERP / CRM Empresarial
-Sistema completo com foco em produtividade e gestão:
-- Multiempresa
-- Estoque e vendas
-- Cadastro de clientes/produtos
-- Relatórios e impressão de comprovantes
-- UI moderna e responsiva
+[Contribuições](https://github.com/mateusoliiveiira?tab=overview) · [Repositórios públicos](https://github.com/mateusoliiveiira?tab=repositories&type=public)
 
-### 💰 Dashboard Crypto (React + API)
-- Conversão em tempo real (CoinGecko)
-- TypeScript + Tailwind
-- Cards, gráficos e layout consistente
-- Projeto com padrão de UI profissional
-
-### 🔐 API REST em Java (Spring Boot)
-- Cadastro de usuários
-- Integração com PostgreSQL
-- Banco no Docker
-- Endpoints REST bem organizados
-
-### 🛒 Sistema de Loja Virtual
-- Login e registro
-- Área admin
-- Produtos e controle básico
-- Integração com banco
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=SEU_USERNAME&show_icons=true&theme=tokyonight" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USERNAME&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <!-- Streak (sequência de contribuições) -->
-  <img height="170em" src="https://streak-stats.demolab.com?user=SEU_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🧭 Como eu trabalho
-
-- ✅ Código organizado e legível
-- ✅ Padrões (MVC/REST) e boas práticas
-- ✅ Interface responsiva e consistente
-- ✅ Foco em performance e validações
-- ✅ Documentação clara (README)
-
----
-
-## 🎯 Objetivos 2026
-
-- 🚀 Evoluir arquitetura backend e padrões de projeto
-- 🐳 Dominar Docker + Deploy em nuvem
-- ☁️ Publicar projetos completos (Render/Vercel)
-- 💼 Conquistar oportunidade como **Dev Full Stack**
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=footer" />
-</p>
+<details>
+  <summary>Ver estatísticas, linguagens e sequência de contribuições</summary>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=mateusoliiveiira&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;locale=pt-br" width="460" alt="Estatísticas de Mateus Oliveira no GitHub">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateusoliiveiira&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;locale=pt-br" width="330" alt="Linguagens mais presentes nos repositórios públicos">
+  </p>
+  <p align="center">
+    <img src="https://streak-stats.demolab.com/?user=mateusoliiveiira&amp;theme=github-dark-blue&amp;hide_border=true" width="460" alt="Sequência de contribuições de Mateus Oliveira">
+  </p>
+</details>
