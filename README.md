@@ -1,7 +1,7 @@
 <h1 align="center">Mateus Oliveira</h1>
 <p align="center">
   <strong>Desenvolvedor Full Stack</strong><br>
-  TypeScript · React · Next.js · PHP · Laravel · PostgreSQL
+  TypeScript · React · Next.js · PHP · Laravel · C# · .NET · PostgreSQL
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/mateus-oliveira-a290552b5/">LinkedIn</a> ·
@@ -9,7 +9,7 @@
   <a href="https://github.com/mateusoliiveiira?tab=repositories">Todos os repositórios</a>
 </p>
 
-Desenvolvo lojas virtuais, painéis administrativos e APIs. Gosto de acompanhar uma funcionalidade de ponta a ponta, da interação na tela às regras que mantêm os dados consistentes no banco.
+Desenvolvo lojas virtuais, painéis administrativos e APIs. Na Zer01, o pedido e a baixa de estoque fazem parte da mesma transação. No Vendinha, um projeto em dupla, a API e o aplicativo desktop compartilham as regras de negócio.
 
 Curso **Ciência da Computação na Unimar**, tenho formação técnica em **Análise e Desenvolvimento de Sistemas pelo SENAI** e busco uma oportunidade em desenvolvimento full stack.
 
@@ -25,7 +25,17 @@ O cliente filtra produtos por tamanho, cor e preço, monta o carrinho e envia o 
 
 `Next.js 16` `React 19` `TypeScript` `PostgreSQL` `Prisma 7` `Docker` `Vercel`
 
-[Ver rota de checkout](https://github.com/mateusoliiveiira/zero1-loja/blob/main/src/app/api/checkout/route.ts) · [Examinar a transação de estoque](https://github.com/mateusoliiveiira/zero1-loja/blob/main/src/lib/repositories/orders.ts)
+[Visitar a loja](https://zero1-loja-nextjs.vercel.app) · [Ver rota de checkout](https://github.com/mateusoliiveiira/zero1-loja/blob/main/src/app/api/checkout/route.ts) · [Examinar a transação de estoque](https://github.com/mateusoliiveiira/zero1-loja/blob/main/src/lib/repositories/orders.ts)
+
+### [Vendinha](https://github.com/mateusoliiveiira/vendinha) · Controle de vendas a prazo
+
+Projeto acadêmico que desenvolvi em dupla com Carlos Heinrich na Unimar. O sistema organiza as contas em aberto por cliente e exibe primeiro quem deve mais. Uma nova dívida só pode ser registrada depois da quitação da anterior.
+
+A API REST e o aplicativo Windows Forms usam a mesma camada de serviços em C#. O Entity Framework Core faz a persistência no PostgreSQL.
+
+`C#` `.NET 8` `Entity Framework Core` `PostgreSQL` `Windows Forms`
+
+[Ver regras de negócio](https://github.com/mateusoliiveiira/vendinha/tree/main/Vendinha/Services) · [Explorar a API](https://github.com/mateusoliiveiira/vendinha/tree/main/Vendinha.Api)
 
 ### [NexusDash](https://github.com/mateusoliiveiira/nexus-dashboard) · Painel de criptoativos
 
@@ -35,6 +45,8 @@ Painel responsivo para consultar saldos, filtrar usuários e simular movimentaç
 - A lista de usuários alterna entre tabela no computador e cartões no celular, com busca, filtros e paginação.
 
 `React` `TypeScript` `Vite` `Tailwind CSS` `Context API`
+
+[Abrir demonstração do NexusDash](https://crypto-three-drab.vercel.app)
 
 ### [API de gestão esportiva](https://github.com/mateusoliiveiira/api-trabalho) · Back-end em PHP
 
